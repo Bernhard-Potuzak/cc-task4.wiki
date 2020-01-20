@@ -11,4 +11,4 @@ After you run the Jar in a command line you get a set of commands you can use on
 * i: Insert a key-value Set from the imported CSV File. After pressing Enter, enter the index you want to insert
 * s: Searches a key in the Database. After pressing Enter, enter the key to search for the corresponding value
 
-The Endpoint the Client uses should Consume multipart/form-data on insert(POST) and search(POST). The endpoints are url + /insert and url + /search
+The Endpoint the Client uses should Consume multipart/form-data on insert(POST) and search(POST). The endpoints should be reachable to url + /insert for insert and url + /search for search
