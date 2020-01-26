@@ -7,4 +7,4 @@ The Worker run as Docker Containers on seperate processes to simulate a distribu
 5. Build the Docker Image with docker build -t <RepoName> <directory> (This can take awhile since its download the Maven Dependencys aswell
 6. Run the Docker file with docker run --rm -v <Volume_name>:/shared --name <ContainerName> --network mainNet -p <external_port>:8080 <repoName>
 
-You can also use the Docker-compose file and start building/upping the containers. The docker-compose has 4 predefined Containers with volumes attached. The Volumes are created automatically if they not exist
+You can also use the Docker-compose file and start the containers. Before you use the docker compose you need to build the Worker and name the image worker. The docker-compose has 4 predefined Containers with volumes attached. The Volumes are created automatically if they not exist
