@@ -9,6 +9,7 @@ The Worker handles four Endpoints. The Request are Multidata/Form encoded with k
 - Search(k)
 - Insert (k,v)
 - Delete (k)
+- Range (k1, kw)
 - ping ()
 
 Search(k) searches for a specific item in the Database and returns if it has found anything. Returns an empty JSON if the key does not exists
@@ -16,6 +17,8 @@ Search(k) searches for a specific item in the Database and returns if it has fou
 Insert(k, v): Inserts a new Key-Value to the DataStore. Overrides the the old value if the key already exists
 
 Delete (k): Deletes a key and the corresponding value
+
+Range (k1, k2): Searches for Strings that lies lexiconically between k1 and k2
 
 ping(): Checks if the Container is still running. Returns a simple 200 if the Server is up and running. This is used to get sure that all Buckets are active and die Client can interact with the System
 
